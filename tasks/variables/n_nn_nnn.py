@@ -19,7 +19,8 @@ def n_sum(n: int) -> int:
 
     :return: результат выполнения
     """
-    result = None
+    result_summary = n + n * n + n * n * n
+    result = result_summary
     return result
 
 

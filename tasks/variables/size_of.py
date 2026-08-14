@@ -7,7 +7,6 @@ getsizeof() возвращает результат в байтах. В одно
 
 Полученный результат округлите до 2 знаков после запятой
 """
-from sys import getsizeof
 from typing import Any
 
 

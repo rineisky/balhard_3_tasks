@@ -23,6 +23,8 @@ def square(side: str) -> tuple:
     :return: Кортеж (Периметр, Площадь, Диагональ)
     :rtype: tuple
     """
+
+
     perimeter = None
     s_square = None
     diagonal = None
