@@ -24,7 +24,6 @@ def square(side: str) -> tuple:
     :rtype: tuple
     """
 
-
     perimeter = None
     s_square = None
     diagonal = None

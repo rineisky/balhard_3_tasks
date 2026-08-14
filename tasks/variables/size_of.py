@@ -7,6 +7,7 @@ getsizeof() возвращает результат в байтах. В одно
 
 Полученный результат округлите до 2 знаков после запятой
 """
+from sys import getsizeof
 from typing import Any
 
 
@@ -15,13 +16,15 @@ def size_in_kb(some_object: Any) -> str:
     и возвращает строку
 
     :param some_object: любой объект
-    :return: стока вида "1.23 кб"
+    :return: строка вида "1.23 кб"
     """
-    result = None
-    return result
+    size_in_bytes = round(getsizeof(some_object) / 1024, 2)
+    result = size_in_bytes
+
+    return f"{result} кб"
 
 
 if __name__ == '__main__':
-    print("Размер 3 ** 90900: ", size_in_kb(3 ** 90900), "кб")
-    print("Размер списка из 100 элементов: ", size_in_kb([i for i in range(100)]), "кб")
-    print("Размер словаря из 100 элементов: ", size_in_kb({i: i for i in range(100)}), "кб")
+    print("Размер 3 ** 90900: ", size_in_kb(3 ** 90900))
+    print("Размер списка из 100 элементов: ", size_in_kb([i for i in range(100)]))
+    print("Размер словаря из 100 элементов: ", size_in_kb({i: i for i in range(100)}))
